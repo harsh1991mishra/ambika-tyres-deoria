@@ -1,10 +1,11 @@
-<!DOCTYPE html>
+<!DOCTYPE h<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ambika Tyres | Authorized Multi-Brand Tyre Showroom & Service in Deoria</title>
-  <meta name="description" content="Ambika Tyres in Kailashpuri, Deoria (Opposite S.S.B.L Inter College, Gorakhpur Road). Authorized dealer for MRF, Apollo, CEAT, Bridgestone tyres, inner tubes, and on-site mechanic fitting." />
+  <title>Ambika Tyres Deoria | Multi-Brand Tyre Showroom & Order Portal</title>
+  <meta name="description" content="Ambika Tyres in Kailashpuri, Deoria (Opposite S.S.B.L Inter College, Gorakhpur Road). Authorized dealer for MRF, Apollo, CEAT, Bridgestone tyres with online order tracking." />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
   <style>
     :root {
       --primary: #d9232e;
@@ -18,27 +19,15 @@
       --border: #e5e7eb;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--text-main);
       background-color: var(--bg-light);
       line-height: 1.6;
     }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
+    a { text-decoration: none; color: inherit; }
 
     /* Top Bar */
     .top-bar {
@@ -47,7 +36,6 @@
       font-size: 0.85rem;
       padding: 0.5rem 1.5rem;
     }
-
     .top-bar-inner {
       max-width: 1200px;
       margin: 0 auto;
@@ -58,13 +46,7 @@
       gap: 0.5rem;
     }
 
-    .top-bar span {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-
-    /* Header & Navigation */
+    /* Header */
     header {
       background-color: #ffffff;
       border-bottom: 1px solid var(--border);
@@ -73,43 +55,26 @@
       z-index: 100;
       box-shadow: 0 2px 8px rgba(0,0,0,0.04);
     }
-
     .nav-container {
       max-width: 1200px;
       margin: 0 auto;
-      padding: 0.9rem 1.5rem;
+      padding: 0.85rem 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 1rem;
     }
-
     .brand {
       display: flex;
       align-items: center;
       gap: 0.75rem;
     }
-
-    .brand-icon {
-      width: 44px;
-      height: 44px;
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-weight: 800;
-      font-size: 1.2rem;
-    }
-
     .brand-text h1 {
       font-size: 1.35rem;
       font-weight: 800;
       color: var(--secondary);
-      letter-spacing: -0.02em;
       line-height: 1.1;
     }
-
     .brand-text p {
       font-size: 0.75rem;
       color: var(--primary);
@@ -117,90 +82,58 @@
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
-
     .nav-links {
       display: flex;
-      gap: 1.75rem;
+      gap: 1.4rem;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
     }
-
-    .nav-links a:hover {
-      color: var(--primary);
-    }
-
+    .nav-links a:hover { color: var(--primary); }
     .nav-cta {
       display: flex;
-      gap: 0.75rem;
+      align-items: center;
+      gap: 0.65rem;
     }
 
+    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.5rem;
-      padding: 0.65rem 1.25rem;
+      gap: 0.45rem;
+      padding: 0.6rem 1.15rem;
       border-radius: 8px;
       font-weight: 600;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       cursor: pointer;
       transition: all 0.2s ease;
       border: none;
     }
+    .btn-primary { background-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background-color: var(--primary-dark); }
+    .btn-whatsapp { background-color: #16a34a; color: #ffffff; }
+    .btn-whatsapp:hover { background-color: #15803d; }
+    .btn-outline { background-color: transparent; border: 1.5px solid #ffffff; color: #ffffff; }
+    .btn-outline:hover { background-color: rgba(255, 255, 255, 0.12); }
+    .btn-dark { background-color: var(--secondary); color: #ffffff; }
+    .btn-dark:hover { background-color: #1f2937; }
+    .btn-light { background-color: #f3f4f6; color: var(--secondary); border: 1px solid #d1d5db; }
+    .btn-light:hover { background-color: #e5e7eb; }
 
-    .btn-primary {
-      background-color: var(--primary);
-      color: #ffffff;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--primary-dark);
-    }
-
-    .btn-whatsapp {
-      background-color: #16a34a;
-      color: #ffffff;
-    }
-
-    .btn-whatsapp:hover {
-      background-color: #15803d;
-    }
-
-    .btn-outline {
-      background-color: transparent;
-      border: 1.5px solid #ffffff;
-      color: #ffffff;
-    }
-
-    .btn-outline:hover {
-      background-color: rgba(255, 255, 255, 0.12);
-    }
-
-    .btn-dark {
-      background-color: var(--secondary);
-      color: #ffffff;
-    }
-
-    .btn-dark:hover {
-      background-color: #1f2937;
-    }
-
-    /* Hero Section */
+    /* Hero */
     .hero {
       background: radial-gradient(circle at top right, #2a1215 0%, var(--secondary) 65%);
       color: #ffffff;
-      padding: 4.5rem 1.5rem;
+      padding: 4rem 1.5rem;
     }
-
     .hero-inner {
       max-width: 1200px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 3rem;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
       align-items: center;
     }
-
     .badge {
       display: inline-block;
       background-color: rgba(217, 35, 46, 0.2);
@@ -210,420 +143,284 @@
       border-radius: 999px;
       font-size: 0.8rem;
       font-weight: 700;
-      margin-bottom: 1.25rem;
+      margin-bottom: 1.1rem;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
     }
-
     .hero h2 {
-      font-size: 2.75rem;
+      font-size: 2.65rem;
       font-weight: 800;
       line-height: 1.15;
-      margin-bottom: 1.25rem;
-      letter-spacing: -0.02em;
+      margin-bottom: 1.1rem;
     }
-
-    .hero h2 span {
-      color: var(--primary);
-    }
-
-    .hero p {
-      color: #d1d5db;
-      font-size: 1.1rem;
-      margin-bottom: 2rem;
-      max-width: 580px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-      margin-bottom: 2rem;
-    }
-
+    .hero h2 span { color: var(--primary); }
+    .hero p { color: #d1d5db; font-size: 1.05rem; margin-bottom: 1.75rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1.75rem; }
     .hero-stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 1rem;
       border-top: 1px solid rgba(255,255,255,0.12);
-      padding-top: 1.5rem;
+      padding-top: 1.25rem;
     }
-
-    .stat-item strong {
-      display: block;
-      font-size: 1.4rem;
-      color: #ffffff;
-    }
-
-    .stat-item span {
-      font-size: 0.82rem;
-      color: #9ca3af;
-    }
+    .stat-item strong { display: block; font-size: 1.35rem; color: #ffffff; }
+    .stat-item span { font-size: 0.8rem; color: #9ca3af; }
 
     .hero-card {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 16px;
-      padding: 2rem;
-      backdrop-filter: blur(8px);
+      padding: 1.75rem;
     }
-
     .hero-card h3 {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       margin-bottom: 1rem;
-      color: #ffffff;
       border-bottom: 1px solid rgba(255,255,255,0.12);
-      padding-bottom: 0.75rem;
+      padding-bottom: 0.65rem;
     }
-
-    .info-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.9rem;
-      font-size: 0.93rem;
-    }
-
+    .info-list { list-style: none; display: flex; flex-direction: column; gap: 0.85rem; font-size: 0.92rem; }
     .info-list li strong {
-      color: #f3f4f6;
       display: block;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
       color: #9ca3af;
     }
 
-    /* Section General */
-    section {
-      padding: 4.5rem 1.5rem;
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-
-    .section-header {
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto 3rem auto;
-    }
-
+    /* Sections */
+    section { padding: 4rem 1.5rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-header { text-align: center; max-width: 680px; margin: 0 auto 2.75rem auto; }
     .section-header span {
       color: var(--primary);
       font-weight: 700;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
     }
+    .section-header h3 { font-size: 1.95rem; font-weight: 800; color: var(--secondary); margin: 0.3rem 0 0.65rem; }
+    .section-header p { color: var(--text-muted); }
 
-    .section-header h3 {
-      font-size: 2rem;
-      font-weight: 800;
-      color: var(--secondary);
-      margin-top: 0.35rem;
-      margin-bottom: 0.75rem;
+    /* Visual Showroom Gallery (Embedded Custom SVG Illustrations) */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
     }
-
-    .section-header p {
-      color: var(--text-muted);
+    .gallery-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
     }
+    .gallery-visual {
+      width: 100%;
+      height: 190px;
+      display: block;
+      background: #111827;
+    }
+    .gallery-caption { padding: 1.2rem; }
+    .gallery-caption h4 { font-size: 1.08rem; color: var(--secondary); margin-bottom: 0.3rem; }
+    .gallery-caption p { font-size: 0.88rem; color: var(--text-muted); }
 
-    /* Brands Strip */
+    /* Brands */
     .brands-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 1.25rem;
     }
-
     .brand-card {
-      background: var(--bg-card);
+      background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.75rem 1.5rem;
+      padding: 1.5rem;
       text-align: center;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
+    .brand-card:hover { transform: translateY(-3px); border-color: var(--primary); }
+    .brand-card h4 { font-size: 1.35rem; font-weight: 800; color: var(--secondary); margin-bottom: 0.35rem; }
+    .brand-card p { font-size: 0.88rem; color: var(--text-muted); }
 
-    .brand-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--primary);
-    }
-
-    .brand-card h4 {
-      font-size: 1.4rem;
-      font-weight: 800;
-      color: var(--secondary);
-      margin-bottom: 0.4rem;
-    }
-
-    .brand-card p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    /* Products & Services */
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 1.75rem;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .card-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 10px;
-      background-color: #fef2f2;
-      color: var(--primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 1.25rem;
-      margin-bottom: 1.15rem;
-    }
-
-    .card h4 {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--secondary);
-      margin-bottom: 0.6rem;
-    }
-
-    .card p {
-      font-size: 0.94rem;
-      color: var(--text-muted);
-      margin-bottom: 1.25rem;
-    }
-
-    .tag-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-    }
-
-    .tag {
-      background: #f3f4f6;
-      color: #374151;
-      font-size: 0.78rem;
-      font-weight: 600;
-      padding: 0.25rem 0.65rem;
-      border-radius: 6px;
-    }
-
-    /* Quote Form + Verified Directory Links */
-    .split-section {
+    /* Portal & Google Sheets Order Tracking */
+    .portal-section {
       background-color: #ffffff;
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
     }
-
-    .split-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2.5rem;
-      align-items: start;
-    }
-
-    .form-box {
+    .auth-banner {
       background: var(--bg-light);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 2rem;
-    }
-
-    .form-box h4 {
-      font-size: 1.35rem;
-      margin-bottom: 0.4rem;
-      color: var(--secondary);
-    }
-
-    .form-box p {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-bottom: 1.5rem;
-    }
-
-    .form-group {
-      margin-bottom: 1rem;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 0.35rem;
-      color: var(--secondary);
-    }
-
-    .form-group input,
-    .form-group select {
-      width: 100%;
-      padding: 0.7rem 0.9rem;
-      border: 1px solid #d1d5db;
-      border-radius: 8px;
-      font-size: 0.95rem;
-      background-color: #ffffff;
-    }
-
-    .directory-box {
+      padding: 1.5rem;
+      margin-bottom: 2rem;
       display: flex;
-      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
       gap: 1rem;
     }
+    .user-profile {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+    .user-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .user-avatar img { width: 100%; height: 100%; object-fit: cover; }
 
-    .directory-card {
+    .portal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 2rem;
+      align-items: start;
+    }
+    .panel-box {
       background: var(--bg-light);
       border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+    }
+    .panel-box h4 { font-size: 1.25rem; color: var(--secondary); margin-bottom: 0.4rem; }
+    .panel-box p.sub { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.25rem; }
+
+    .form-group { margin-bottom: 0.95rem; }
+    .form-group label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 0.3rem; color: var(--secondary); }
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 0.65rem 0.85rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      background: #ffffff;
+    }
+
+    /* Order Table */
+    .table-wrap { overflow-x: auto; margin-top: 1rem; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border-radius: 10px; overflow: hidden; font-size: 0.88rem; }
+    th, td { padding: 0.75rem 0.9rem; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: #f1f5f9; font-weight: 700; color: var(--secondary); }
+    .status-pill {
+      display: inline-block;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .status-received { background: #fef3c7; color: #92400e; }
+    .status-preparing { background: #dbeafe; color: #1e40af; }
+    .status-delivery { background: #e0e7ff; color: #3730a3; }
+    .status-completed { background: #dcfce7; color: #166534; }
+
+    /* Setup Accordion */
+    details.setup-guide {
+      margin-top: 1.5rem;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      font-size: 0.88rem;
+    }
+    details.setup-guide summary {
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--secondary);
+    }
+    pre.code-snippet {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 0.9rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.8rem;
+      margin-top: 0.75rem;
+    }
+
+    /* External Directories & Location */
+    .directory-box { display: flex; flex-direction: column; gap: 0.9rem; }
+    .directory-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 1.25rem 1.5rem;
+      padding: 1.15rem 1.4rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 1rem;
-      transition: border-color 0.2s ease, background-color 0.2s ease;
     }
-
-    .directory-card:hover {
-      border-color: var(--primary);
-      background-color: #ffffff;
-    }
-
-    .dir-info h5 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--secondary);
-      margin-bottom: 0.2rem;
-    }
-
-    .dir-info p {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-    }
-
+    .directory-card:hover { border-color: var(--primary); }
     .dir-badge {
-      background-color: #fee2e2;
+      background: #fee2e2;
       color: var(--primary);
       font-size: 0.78rem;
       font-weight: 700;
-      padding: 0.35rem 0.75rem;
+      padding: 0.3rem 0.7rem;
       border-radius: 6px;
       white-space: nowrap;
-    }
-
-    /* Location & Hours */
-    .location-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2rem;
-    }
-
-    .location-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 2rem;
-    }
-
-    .location-card h4 {
-      font-size: 1.3rem;
-      margin-bottom: 1rem;
-      color: var(--secondary);
-    }
-
-    .detail-row {
-      margin-bottom: 1rem;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .detail-row:last-child {
-      border-bottom: none;
-      margin-bottom: 0;
-      padding-bottom: 0;
-    }
-
-    .detail-row strong {
-      display: block;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 0.2rem;
     }
 
     /* Footer */
     footer {
       background-color: var(--secondary);
       color: #d1d5db;
-      padding: 3.5rem 1.5rem 2rem 1.5rem;
+      padding: 3.25rem 1.5rem 2rem;
     }
-
     .footer-grid {
       max-width: 1200px;
       margin: 0 auto;
       display: grid;
       grid-template-columns: 1.5fr 1fr 1fr;
-      gap: 2.5rem;
-      padding-bottom: 2.5rem;
+      gap: 2rem;
+      padding-bottom: 2rem;
       border-bottom: 1px solid rgba(255,255,255,0.1);
     }
-
-    .footer-grid h4 {
-      color: #ffffff;
-      font-size: 1.1rem;
-      margin-bottom: 1rem;
-    }
-
-    .footer-links {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.6rem;
-      font-size: 0.9rem;
-    }
-
-    .footer-links a:hover {
-      color: #ffffff;
-      text-decoration: underline;
-    }
-
+    .footer-grid h4 { color: #ffffff; margin-bottom: 0.9rem; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.88rem; }
+    .footer-links a:hover { color: #ffffff; text-decoration: underline; }
     .footer-bottom {
       max-width: 1200px;
-      margin: 1.5rem auto 0 auto;
+      margin: 1.5rem auto 0;
       display: flex;
       justify-content: space-between;
-      align-items: center;
       flex-wrap: wrap;
       gap: 1rem;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       color: #9ca3af;
     }
 
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.65);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-backdrop.active { display: flex; }
+    .modal-card {
+      background: #ffffff;
+      border-radius: 14px;
+      max-width: 440px;
+      width: 100%;
+      padding: 1.75rem;
+      box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+    }
+
     @media (max-width: 900px) {
-      .hero-inner,
-      .split-grid,
-      .location-grid,
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-      .nav-links {
-        display: none;
-      }
-      .hero h2 {
-        font-size: 2.15rem;
-      }
+      .hero-inner, .portal-grid, .footer-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero h2 { font-size: 2.05rem; }
     }
   </style>
 </head>
@@ -633,15 +430,22 @@
   <div class="top-bar">
     <div class="top-bar-inner">
       <span>📍 Opposite S.S.B.L. Inter College, Gorakhpur Road, Kailashpuri, Deoria (UP)</span>
-      <span>🕘 Open Mon–Sun: 9:00 AM – 8:00 PM | 📞 +91 94517 62098</span>
+      <span>🕘 Mon–Sun: 9:00 AM – 8:00 PM | 📞 +91 94517 62098</span>
     </div>
   </div>
 
-  <!-- Navigation -->
+  <!-- Header with Embedded Custom SVG Logo -->
   <header>
     <div class="nav-container">
       <a href="#" class="brand">
-        <div class="brand-icon">AT</div>
+        <!-- Custom Embedded Brand Logo SVG -->
+        <svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ambika Tyres Logo">
+          <rect width="64" height="64" rx="14" fill="#111827"/>
+          <circle cx="32" cy="32" r="22" stroke="#D9232E" stroke-width="6" stroke-dasharray="7 3"/>
+          <circle cx="32" cy="32" r="14" stroke="#F59E0B" stroke-width="2.5"/>
+          <circle cx="32" cy="32" r="6" fill="#FFFFFF"/>
+          <path d="M32 10V18M32 46V54M10 32H18M46 32H54" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
         <div class="brand-text">
           <h1>AMBIKA TYRES</h1>
           <p>Deoria • Est. 2018</p>
@@ -649,13 +453,14 @@
       </a>
 
       <nav class="nav-links">
+        <a href="#showroom">Showroom Gallery</a>
         <a href="#brands">Brands</a>
-        <a href="#products">Products &amp; Services</a>
-        <a href="#directories">Verified Listings</a>
-        <a href="#location">Location &amp; Contact</a>
+        <a href="#order-portal">Order &amp; Track</a>
+        <a href="#directories">Verified Links</a>
       </nav>
 
       <div class="nav-cta">
+        <button type="button" class="btn btn-light" id="openLoginBtn">👤 Customer / Admin Login</button>
         <a href="tel:+919451762098" class="btn btn-primary">Call Now</a>
       </div>
     </div>
@@ -665,322 +470,361 @@
   <section class="hero">
     <div class="hero-inner">
       <div>
-        <span class="badge">Trusted Tyre Dealer in Deoria Since 2018</span>
-        <h2>Genuine Tyres &amp; Fast Fitting in <span>Deoria</span></h2>
+        <span class="badge">Authorized Tyre Showroom • Gorakhpur Road, Deoria</span>
+        <h2>Genuine Tyres &amp; Live Order Tracking in <span>Deoria</span></h2>
         <p>
-          Your one-stop tyre showroom on Gorakhpur Road, Kailashpuri. We stock original car, bike, commercial, and solid rubber tyres from MRF, Apollo, CEAT, and Bridgestone with on-site mechanic installation.
+          Opposite S.S.B.L. Inter College, Kailashpuri. Shop MRF, Apollo, CEAT, and Bridgestone tyres for cars, bikes, and commercial vehicles — book online and track your order status in real time.
         </p>
 
         <div class="hero-actions">
-          <a href="tel:+919451762098" class="btn btn-primary">📞 Call +91 94517 62098</a>
-          <a href="https://wa.me/919451762098?text=Hello%20Ambika%20Tyres%20Deoria%2C%20I%20want%20to%20enquire%20about%20tyre%20prices." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">💬 WhatsApp Quote</a>
+          <a href="#order-portal" class="btn btn-primary">🛒 Place &amp; Track Order</a>
+          <a href="https://wa.me/919451762098?text=Hello%20Ambika%20Tyres%20Deoria%2C%20I%20want%20to%20enquire%20about%20tyres." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">💬 WhatsApp Quote</a>
           <a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer" class="btn btn-outline">🗺️ Google Maps</a>
         </div>
 
         <div class="hero-stats">
           <div class="stat-item">
             <strong>Est. 2018</strong>
-            <span>Serving Deoria District</span>
+            <span>Trusted in Deoria</span>
           </div>
           <div class="stat-item">
             <strong>4+ Brands</strong>
             <span>MRF, Apollo, CEAT, Bridgestone</span>
           </div>
           <div class="stat-item">
-            <strong>On-Site</strong>
-            <span>Mechanic &amp; Same-Day Delivery</span>
+            <strong>Google Sync</strong>
+            <span>Live Sheet Order Tracking</span>
           </div>
         </div>
       </div>
 
       <div class="hero-card">
-        <h3>Store Quick Details</h3>
+        <h3>Store &amp; Billing Details</h3>
         <ul class="info-list">
           <li>
-            <strong>Primary Store Address</strong>
+            <strong>Main Showroom Address</strong>
             In front of S.S.B.L. Inter College, MDR 21E, Gorakhpur Road, Near Over Bridge, Kailashpuri / Kutchery, Deoria, UP 274001 / 274806
           </li>
           <li>
-            <strong>Contact Person &amp; Phone</strong>
+            <strong>Sadar Branch</strong>
+            Near Food Junction, Deoria Sadar Railway Station Road, Deoria
+          </li>
+          <li>
+            <strong>Contact &amp; Proprietor</strong>
             Anchal Mishra — <a href="tel:+919451762098" style="color:#fca5a5; font-weight:700;">+91 94517 62098</a>
           </li>
           <li>
-            <strong>GST Registration</strong>
-            09GCYPM3825H1ZU
-          </li>
-          <li>
-            <strong>Accepted Payment Modes</strong>
-            UPI (Google Pay, PhonePe, Paytm) &amp; Cash
-          </li>
-          <li>
-            <strong>Working Hours</strong>
-            Monday – Sunday: 9:00 AM – 8:00 PM
+            <strong>GSTIN &amp; Payments</strong>
+            09GCYPM3825H1ZU • UPI &amp; Cash Accepted
           </li>
         </ul>
       </div>
     </div>
   </section>
 
-  <!-- Brands Section -->
-  <section id="brands">
+  <!-- Embedded Visual Showroom & Service Photos (Self-Contained SVG Artworks) -->
+  <section id="showroom">
     <div class="container">
       <div class="section-header">
-        <span>Authorized Multi-Brand Stock</span>
-        <h3>Top Tyre Brands Available</h3>
-        <p>100% genuine tyres with manufacturer warranty for two-wheelers, passenger cars, SUVs, and commercial vehicles.</p>
+        <span>Visual Showcase</span>
+        <h3>Showroom, Stock &amp; On-Site Services</h3>
+        <p>Explore our tyre range, commercial fleet solutions, and quick fitting bay in Deoria.</p>
       </div>
 
+      <div class="gallery-grid">
+        <!-- Card 1: Showroom Storefront Graphic -->
+        <div class="gallery-card">
+          <svg class="gallery-visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1e293b"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="220" fill="url(#sky)"/>
+            <rect x="25" y="45" width="350" height="145" rx="8" fill="#1f2937" stroke="#374151" stroke-width="2"/>
+            <rect x="25" y="45" width="350" height="42" rx="6" fill="#d9232e"/>
+            <text x="200" y="72" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle">AMBIKA TYRES • DEORIA</text>
+            <text x="200" y="102" fill="#f59e0b" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle">MRF • APOLLO • CEAT • BRIDGESTONE</text>
+            <!-- Stacked Tyres Graphic -->
+            <circle cx="95" cy="148" r="28" fill="#111827" stroke="#9ca3af" stroke-width="6"/>
+            <circle cx="95" cy="148" r="12" fill="#374151"/>
+            <circle cx="165" cy="148" r="28" fill="#111827" stroke="#9ca3af" stroke-width="6"/>
+            <circle cx="165" cy="148" r="12" fill="#374151"/>
+            <circle cx="235" cy="148" r="28" fill="#111827" stroke="#9ca3af" stroke-width="6"/>
+            <circle cx="235" cy="148" r="12" fill="#374151"/>
+            <circle cx="305" cy="148" r="28" fill="#111827" stroke="#9ca3af" stroke-width="6"/>
+            <circle cx="305" cy="148" r="12" fill="#374151"/>
+            <rect x="0" y="190" width="400" height="30" fill="#090d16"/>
+            <text x="200" y="209" fill="#9ca3af" font-family="sans-serif" font-size="10" text-anchor="middle">Opp. S.S.B.L. Inter College, Gorakhpur Road, Kailashpuri</text>
+          </svg>
+          <div class="gallery-caption">
+            <h4>Kailashpuri Main Showroom</h4>
+            <p>Full range of tubeless car radials, bike tyres, and inner tubes ready for immediate pickup.</p>
+          </div>
+        </div>
+
+        <!-- Card 2: Car & SUV Performance Radials -->
+        <div class="gallery-card">
+          <svg class="gallery-visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="220" fill="#111827"/>
+            <circle cx="200" cy="110" r="76" fill="#1f2937" stroke="#d9232e" stroke-width="10" stroke-dasharray="12 5"/>
+            <circle cx="200" cy="110" r="52" fill="#0f172a" stroke="#e5e7eb" stroke-width="4"/>
+            <circle cx="200" cy="110" r="18" fill="#d9232e"/>
+            <line x1="200" y1="58" x2="200" y2="162" stroke="#9ca3af" stroke-width="4"/>
+            <line x1="148" y1="110" x2="252" y2="110" stroke="#9ca3af" stroke-width="4"/>
+            <line x1="163" y1="73" x2="237" y2="147" stroke="#9ca3af" stroke-width="4"/>
+            <line x1="237" y1="73" x2="163" y2="147" stroke="#9ca3af" stroke-width="4"/>
+            <text x="200" y="205" fill="#f3f4f6" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">TUBELESS PASSENGER &amp; SUV RADIALS</text>
+          </svg>
+          <div class="gallery-caption">
+            <h4>Car &amp; SUV Tubeless Tyres</h4>
+            <p>All-weather grip and highway comfort tyres from MRF, Bridgestone, CEAT, and Apollo.</p>
+          </div>
+        </div>
+
+        <!-- Card 3: Commercial & Industrial Tyres -->
+        <div class="gallery-card">
+          <svg class="gallery-visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="220" fill="#18181b"/>
+            <rect x="65" y="65" width="180" height="80" rx="8" fill="#d9232e"/>
+            <rect x="245" y="88" width="75" height="57" rx="6" fill="#f59e0b"/>
+            <rect x="265" y="96" width="42" height="24" rx="3" fill="#111827"/>
+            <circle cx="115" cy="152" r="24" fill="#09090b" stroke="#d4d4d8" stroke-width="6"/>
+            <circle cx="185" cy="152" r="24" fill="#09090b" stroke="#d4d4d8" stroke-width="6"/>
+            <circle cx="282" cy="152" r="24" fill="#09090b" stroke="#d4d4d8" stroke-width="6"/>
+            <text x="155" y="110" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="800" text-anchor="middle">HEAVY DUTY FLEET</text>
+            <text x="200" y="205" fill="#f3f4f6" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">TRUCK, TRACTOR &amp; SOLID RUBBER TYRES</text>
+          </svg>
+          <div class="gallery-caption">
+            <h4>Commercial &amp; Solid Rubber Tyres</h4>
+            <p>High-load tyres and heavy-duty butyl tubes for transport trucks, LCVs, and tractors.</p>
+          </div>
+        </div>
+
+        <!-- Card 4: On-Site Mechanic Service -->
+        <div class="gallery-card">
+          <svg class="gallery-visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="220" fill="#0f172a"/>
+            <circle cx="200" cy="105" r="64" fill="#1e293b" stroke="#16a34a" stroke-width="4"/>
+            <path d="M175 105L192 122L228 86" stroke="#22c55e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <text x="200" y="192" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">ON-SITE MECHANIC &amp; SAME-DAY DELIVERY</text>
+          </svg>
+          <div class="gallery-caption">
+            <h4>Quick Fitting &amp; Local Delivery</h4>
+            <p>Fast on-site installation at our Gorakhpur Road bay plus local dispatch across Deoria.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands Section -->
+  <section id="brands" style="padding-top: 0;">
+    <div class="container">
       <div class="brands-grid">
         <div class="brand-card">
           <h4>MRF TYRES</h4>
-          <p>ZVTS, ZVTV, Wanderer Tubeless &amp; Tube-Type tyres for hatchbacks, sedans, SUVs, and bikes.</p>
+          <p>ZVTS, ZVTV, Wanderer Tubeless &amp; Tube-Type tyres for cars, SUVs, and two-wheelers.</p>
         </div>
         <div class="brand-card">
           <h4>APOLLO TYRES</h4>
-          <p>Leading commercial vehicle tyres, passenger car radials, and heavy-duty load tyres.</p>
+          <p>Commercial vehicle tyres, passenger radials, and heavy-load transport tyres.</p>
         </div>
         <div class="brand-card">
           <h4>CEAT TYRES</h4>
-          <p>Durable grip tyres for Indian roads across two-wheelers, cars, and light commercial vehicles.</p>
+          <p>High-grip tyres engineered for Indian highways and rural roads.</p>
         </div>
         <div class="brand-card">
           <h4>BRIDGESTONE</h4>
-          <p>Premium comfort, low-noise highway touring, and long-life passenger car radial tyres.</p>
+          <p>Premium low-noise touring and long-life passenger car radial tyres.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Products & Services -->
-  <section id="products" style="padding-top: 1rem;">
+  <!-- Google Login & Google Sheets Order Booking + Tracking Portal -->
+  <section id="order-portal" class="portal-section">
     <div class="container">
       <div class="section-header">
-        <span>Complete Tyre Solutions</span>
-        <h3>Products &amp; On-Site Services</h3>
-        <p>From everyday commuter bikes to commercial transport fleets, we keep Deoria moving safely.</p>
+        <span>Customer &amp; Admin Portal</span>
+        <h3>Google Sign-In &amp; Live Order Tracking</h3>
+        <p>Sign in with Google to place tyre orders, sync customer details directly to Google Sheets, and track delivery status.</p>
       </div>
 
-      <div class="grid-3">
-        <div class="card">
+      <!-- Auth Status Bar -->
+      <div class="auth-banner">
+        <div class="user-profile">
+          <div class="user-avatar" id="userAvatar">AT</div>
           <div>
-            <div class="card-icon">🚗</div>
-            <h4>Car &amp; SUV Tyres</h4>
-            <p>Wide inventory of tubeless and tube-type radials in popular sizes including 155/70 R13, 165/70 R14, 215/75 R15, and 265/65 R17.</p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">Tubeless</span>
-            <span class="tag">All-Terrain</span>
-            <span class="tag">Hatchback &amp; SUV</span>
+            <strong id="userNameDisplay" style="display:block; color: var(--secondary);">Guest Visitor</strong>
+            <span id="userEmailDisplay" style="font-size: 0.84rem; color: var(--text-muted);">Sign in with Google or Demo Account to sync orders</span>
           </div>
         </div>
 
-        <div class="card">
-          <div>
-            <div class="card-icon">🚛</div>
-            <h4>Commercial &amp; Industrial Tyres</h4>
-            <p>High-mileage tyres for trucks, pickups, tempos, tractors, and industrial solid rubber tyres.</p>
+        <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+          <!-- Google Identity Services Container -->
+          <div id="g_id_onload"
+               data-client_id="YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com"
+               data-callback="handleGoogleCredentialResponse"
+               data-auto_prompt="false">
           </div>
-          <div class="tag-list">
-            <span class="tag">Apollo Commercial</span>
-            <span class="tag">Solid Rubber Tyres</span>
-            <span class="tag">Heavy Load</span>
-          </div>
-        </div>
+          <div class="g_id_signin" data-type="standard" data-shape="rectangular" data-theme="outline" data-text="signin_with" data-size="medium"></div>
 
-        <div class="card">
-          <div>
-            <div class="card-icon">🏍️</div>
-            <h4>Two-Wheeler Tyres &amp; Tubes</h4>
-            <p>Front and rear tyres plus heavy-duty butyl rubber inner tubes for motorcycles and scooters.</p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">Bike &amp; Scooter</span>
-            <span class="tag">Car &amp; Rubber Tubes</span>
-          </div>
-        </div>
-
-        <div class="card">
-          <div>
-            <div class="card-icon">🔧</div>
-            <h4>On-Site Mechanic &amp; Fitting</h4>
-            <p>Quick visit installation with an experienced on-site mechanic right at our Gorakhpur Road storefront.</p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">Fast Fitting</span>
-            <span class="tag">Valve &amp; Tube Check</span>
-          </div>
-        </div>
-
-        <div class="card">
-          <div>
-            <div class="card-icon">🚚</div>
-            <h4>Local Delivery in Deoria</h4>
-            <p>Need urgent replacement tyres delivered to your garage or fleet yard in Deoria? Call for same-day local dispatch.</p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">Same-Day Dispatch</span>
-            <span class="tag">Fleet Orders</span>
-          </div>
-        </div>
-
-        <div class="card">
-          <div>
-            <div class="card-icon">💳</div>
-            <h4>Easy Billing &amp; GST Invoices</h4>
-            <p>Transparent pricing with proper GST billing (GSTIN: 09GCYPM3825H1ZU) and instant UPI or Cash payment.</p>
-          </div>
-          <div class="tag-list">
-            <span class="tag">GST Invoice</span>
-            <span class="tag">UPI &amp; Cash</span>
-          </div>
+          <button type="button" class="btn btn-dark" id="demoCustomerBtn">Demo Customer Login</button>
+          <button type="button" class="btn btn-primary" id="demoAdminBtn">Admin Mode</button>
+          <button type="button" class="btn btn-light" id="logoutBtn" style="display:none;">Sign Out</button>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Instant Quote & External Directory Links -->
-  <section id="directories" class="split-section">
-    <div class="container">
-      <div class="section-header">
-        <span>Connect &amp; Verify Online</span>
-        <h3>Official Profiles &amp; Instant Price Enquiry</h3>
-        <p>Check our verified business listings across Google, Justdial, IndiaMART, and Magicpin, or send your tyre size directly on WhatsApp.</p>
-      </div>
+      <div class="portal-grid">
+        <!-- Order Placement Form -->
+        <div class="panel-box">
+          <h4>Place Tyre Order / Booking</h4>
+          <p class="sub">Orders save to your live tracker and sync automatically to Google Sheets when your Apps Script URL is connected.</p>
 
-      <div class="split-grid">
-        <!-- Interactive WhatsApp Quote Builder -->
-        <div class="form-box">
-          <h4>Get Instant Tyre Price on WhatsApp</h4>
-          <p>Select your vehicle and enter your tyre size to send a direct quote request to Ambika Tyres.</p>
-
-          <form id="quoteForm">
+          <form id="orderForm">
             <div class="form-group">
-              <label for="vehicleType">Vehicle Category</label>
-              <select id="vehicleType" required>
-                <option value="Car / SUV">Car / SUV</option>
-                <option value="Motorcycle / Scooter">Motorcycle / Scooter</option>
-                <option value="Commercial Vehicle / Truck">Commercial Vehicle / Truck</option>
-                <option value="Tractor / Industrial Solid Tyre">Tractor / Industrial Solid Tyre</option>
-                <option value="Inner Tube Only">Inner Tube Only</option>
+              <label for="custName">Customer Full Name</label>
+              <input type="text" id="custName" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="custPhone">Mobile / WhatsApp Number</label>
+              <input type="tel" id="custPhone" placeholder="e.g. 9876543210" required />
+            </div>
+
+            <div class="form-group">
+              <label for="custAddress">Delivery / Fitting Location in Deoria</label>
+              <input type="text" id="custAddress" placeholder="e.g. Kailashpuri / Civil Lines / At Showroom" required />
+            </div>
+
+            <div class="form-group">
+              <label for="orderBrand">Brand &amp; Tyre Size</label>
+              <input type="text" id="orderBrand" placeholder="e.g. MRF 165/70 R14 (Qty: 2)" required />
+            </div>
+
+            <div class="form-group">
+              <label for="orderSource">Order Platform</label>
+              <select id="orderSource">
+                <option value="Website">Website Direct</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="IndiaMART">IndiaMART</option>
+                <option value="Justdial">Justdial</option>
+                <option value="Walk-In">Showroom Walk-In</option>
               </select>
             </div>
 
-            <div class="form-group">
-              <label for="tyreSize">Tyre Size or Vehicle Model (e.g. 165/70 R14 or Swift)</label>
-              <input type="text" id="tyreSize" placeholder="Enter tyre size or vehicle name" required />
-            </div>
-
-            <div class="form-group">
-              <label for="prefBrand">Preferred Brand</label>
-              <select id="prefBrand">
-                <option value="Any Best Option">Any Best Option (Compare All)</option>
-                <option value="MRF">MRF</option>
-                <option value="Apollo">Apollo</option>
-                <option value="CEAT">CEAT</option>
-                <option value="Bridgestone">Bridgestone</option>
-              </select>
-            </div>
-
-            <button type="submit" class="btn btn-whatsapp" style="width: 100%; padding: 0.85rem;">
-              Send Quote Request via WhatsApp
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.8rem;">
+              Submit Order &amp; Sync to Google Sheet
             </button>
+            <p id="syncStatusMsg" style="font-size: 0.82rem; color: #16a34a; margin-top: 0.6rem; font-weight: 600;"></p>
           </form>
         </div>
 
-        <!-- All Verified External Platform Links -->
-        <div class="directory-box">
-          <a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer" class="directory-card">
-            <div class="dir-info">
-              <h5>Google Maps &amp; Business Profile</h5>
-              <p>Navigate to Kailashpuri, Deoria (Opposite S.S.B.L. Inter College) &amp; view ratings.</p>
-            </div>
-            <span class="dir-badge">Open Map ↗</span>
-          </a>
+        <!-- Live Order Tracking Table -->
+        <div class="panel-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+            <h4>Live Order Tracker</h4>
+            <span id="roleBadge" class="status-pill status-preparing">Customer View</span>
+          </div>
+          <p class="sub">Track real-time order progress from <strong>Order Received</strong> → <strong>Preparing Order</strong> → <strong>Out for Delivery / Fitting</strong>.</p>
 
-          <a href="https://www.justdial.com/Deoria/Ambika-Tyres-Near-Ssbl-School-Over-Bridge-Deoria-Kutchery/9999P5568-5568-241016143012-A6L7_BZDET" target="_blank" rel="noopener noreferrer" class="directory-card">
-            <div class="dir-info">
-              <h5>Justdial — Deoria Kutchery (Gorakhpur Road)</h5>
-              <p>Commercial Vehicle &amp; Apollo Tyre Dealer listing near SSBL School Over Bridge.</p>
-            </div>
-            <span class="dir-badge">View Justdial ↗</span>
-          </a>
+          <div style="display:flex; gap:0.5rem; margin-bottom:1rem;">
+            <input type="text" id="trackSearchInput" placeholder="Search by Order ID, Name, or Phone..." style="flex:1; padding:0.55rem 0.8rem; border:1px solid #d1d5db; border-radius:8px;" />
+            <button type="button" class="btn btn-dark" id="refreshOrdersBtn">Refresh</button>
+          </div>
 
-          <a href="https://www.justdial.com/Deoria/Ambika-Tyre-Near-Food-Junction-Deoria-Sadar/9999P5568-5568-191227140719-C7X7_BZDET" target="_blank" rel="noopener noreferrer" class="directory-card">
-            <div class="dir-info">
-              <h5>Justdial — Deoria Sadar (Near Food Junction)</h5>
-              <p>Car &amp; Tubeless Tyre catalogue listing near Deoria Sadar Railway Station.</p>
-            </div>
-            <span class="dir-badge">View Branch ↗</span>
-          </a>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer &amp; Phone</th>
+                  <th>Tyre Details</th>
+                  <th>Platform</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="ordersTableBody">
+                <!-- Populated dynamically via JS -->
+              </tbody>
+            </table>
+          </div>
 
-          <a href="https://www.indiamart.com/ambika-tyres-deoria/products.html" target="_blank" rel="noopener noreferrer" class="directory-card">
-            <div class="dir-info">
-              <h5>IndiaMART Verified Catalog</h5>
-              <p>B2B &amp; bulk enquiries for Solid Tyres, Car Tubes, and Rubber Tubes (GST Verified).</p>
-            </div>
-            <span class="dir-badge">IndiaMART ↗</span>
-          </a>
-
-          <a href="https://magicpin.in/Deoria/Kailashpuri/Autocare/Ambika-Tyres/store/137c25c" target="_blank" rel="noopener noreferrer" class="directory-card">
-            <div class="dir-info">
-              <h5>Magicpin Store Page</h5>
-              <p>Kailashpuri Autocare listing, directions, and local store offers.</p>
-            </div>
-            <span class="dir-badge">Magicpin ↗</span>
-          </a>
+          <!-- Google Apps Script Connection Setup -->
+          <details class="setup-guide">
+            <summary>⚙️ Connect Your Google Sheet &amp; Google Client ID (1-Minute Setup)</summary>
+            <p style="margin-top:0.5rem; color:var(--text-muted);">
+              1. Replace <code>YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com</code> in this file with your Google Cloud OAuth Client ID.<br/>
+              2. Create a Google Sheet with columns: <code>OrderID | Timestamp | Name | Phone | Address | Item | Platform | Status</code>.<br/>
+              3. Open <strong>Extensions → Apps Script</strong> in your Google Sheet, paste the code below, deploy as a Web App (Access: Anyone), and paste your Web App URL into <code>GOOGLE_SHEET_WEBAPP_URL</code> in the script section.
+            </p>
+            <pre class="code-snippet">function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var data = JSON.parse(e.postData.contents);
+  sheet.appendRow([
+    data.orderId, new Date(), data.name, data.phone,
+    data.address, data.item, data.platform, data.status
+  ]);
+  return ContentService.createTextOutput(JSON.stringify({result: "success"}))
+    .setMimeType(ContentService.MimeType.JSON);
+}</pre>
+          </details>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Location & Branches -->
-  <section id="location">
+  <!-- Verified External Links -->
+  <section id="directories">
     <div class="container">
       <div class="section-header">
-        <span>Visit Our Store in Deoria</span>
-        <h3>Store Locations &amp; Landmarks</h3>
-        <p>Easily accessible on Gorakhpur Road (MDR 21E) with quick roadside pull-in for tyre fitting.</p>
+        <span>Official Listings</span>
+        <h3>Verified Business Profiles &amp; Maps</h3>
+        <p>Access Ambika Tyres across Google Maps, Justdial, IndiaMART, and Magicpin.</p>
       </div>
 
-      <div class="location-grid">
-        <div class="location-card">
-          <h4>Main Showroom — Kailashpuri / Kutchery</h4>
-          <div class="detail-row">
-            <strong>Address</strong>
-            In front of S.S.B.L. Inter College, MDR 21E, Gorakhpur Road, Near Over Bridge, Kailashpuri / Kutchery, Deoria, Uttar Pradesh 274001 / 274806
+      <div class="directory-box">
+        <a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>Google Maps — Kailashpuri, Deoria</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">In front of S.S.B.L. Inter College, MDR 21E, Gorakhpur Road, Deoria</p>
           </div>
-          <div class="detail-row">
-            <strong>Phone &amp; WhatsApp</strong>
-            <a href="tel:+919451762098" style="color:var(--primary); font-weight:700;">+91 94517 62098</a>
-          </div>
-          <div class="detail-row">
-            <strong>Hours</strong>
-            Open Daily (Monday – Sunday): 9:00 AM – 8:00 PM
-          </div>
-          <div style="margin-top: 1.25rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
-            <a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get Directions</a>
-            <a href="tel:+919451762098" class="btn btn-dark">Call Showroom</a>
-          </div>
-        </div>
+          <span class="dir-badge">Open Map ↗</span>
+        </a>
 
-        <div class="location-card">
-          <h4>Sadar Station Point — Near Food Junction</h4>
-          <div class="detail-row">
-            <strong>Address</strong>
-            Near Food Junction, Deoria Sadar Railway Station Road, Deoria, Uttar Pradesh 274001
+        <a href="https://www.justdial.com/Deoria/Ambika-Tyres-Near-Ssbl-School-Over-Bridge-Deoria-Kutchery/9999P5568-5568-241016143012-A6L7_BZDET" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>Justdial — Deoria Kutchery (Gorakhpur Road)</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">Commercial Vehicle &amp; Apollo Tyre Dealer near SSBL School Over Bridge</p>
           </div>
-          <div class="detail-row">
-            <strong>Specialty</strong>
-            MRF &amp; CEAT Car Tubeless Tyres, Two-Wheeler Tyres, and Installation Services
+          <span class="dir-badge">Justdial ↗</span>
+        </a>
+
+        <a href="https://www.justdial.com/Deoria/Ambika-Tyre-Near-Food-Junction-Deoria-Sadar/9999P5568-5568-191227140719-C7X7_BZDET" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>Justdial — Deoria Sadar (Near Food Junction)</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">MRF &amp; CEAT Car Tubeless Tyre catalogue near Deoria Sadar Station</p>
           </div>
-          <div class="detail-row">
-            <strong>Payments</strong>
-            Cash &amp; Digital UPI Accepted
+          <span class="dir-badge">Sadar Branch ↗</span>
+        </a>
+
+        <a href="https://www.indiamart.com/ambika-tyres-deoria/products.html" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>IndiaMART Verified Storefront</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">Solid Rubber Tyres, Car Inner Tubes &amp; Bulk Orders (GST: 09GCYPM3825H1ZU)</p>
           </div>
-          <div style="margin-top: 1.25rem;">
-            <a href="https://www.justdial.com/Deoria/Ambika-Tyre-Near-Food-Junction-Deoria-Sadar/9999P5568-5568-191227140719-C7X7_BZDET" target="_blank" rel="noopener noreferrer" class="btn btn-dark">View Sadar Listing on Justdial</a>
+          <span class="dir-badge">IndiaMART ↗</span>
+        </a>
+
+        <a href="https://magicpin.in/Deoria/Kailashpuri/Autocare/Ambika-Tyres/store/137c25c" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>Magicpin Autocare Listing</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">Kailashpuri store details and local directions</p>
           </div>
-        </div>
+          <span class="dir-badge">Magicpin ↗</span>
+        </a>
       </div>
     </div>
   </section>
@@ -990,56 +834,1381 @@
     <div class="footer-grid">
       <div>
         <h4>AMBIKA TYRES — DEORIA</h4>
-        <p style="font-size: 0.9rem; line-height: 1.65; margin-bottom: 1rem;">
-          Authorized multi-brand tyre dealer in Deoria offering MRF, Apollo, CEAT, and Bridgestone tyres, rubber inner tubes, and on-site mechanic fitting since 2018.
+        <p style="font-size:0.88rem; margin-bottom:0.85rem;">
+          Authorized dealer for MRF, Apollo, CEAT, and Bridgestone tyres in Deoria since 2018. Opposite S.S.B.L. Inter College, Gorakhpur Road, Kailashpuri, Deoria (UP).
         </p>
-        <p style="font-size: 0.85rem; color: #9ca3af;">GSTIN: 09GCYPM3825H1ZU</p>
+        <p style="font-size:0.83rem; color:#9ca3af;">GSTIN: 09GCYPM3825H1ZU • Phone: +91 94517 62098</p>
       </div>
 
       <div>
-        <h4>Quick Navigation</h4>
+        <h4>Quick Links</h4>
         <ul class="footer-links">
+          <li><a href="#showroom">Showroom Gallery</a></li>
           <li><a href="#brands">Tyre Brands</a></li>
-          <li><a href="#products">Products &amp; Services</a></li>
-          <li><a href="#directories">Instant WhatsApp Quote</a></li>
-          <li><a href="#location">Store Address &amp; Hours</a></li>
+          <li><a href="#order-portal">Order &amp; Google Sheet Tracker</a></li>
+          <li><a href="#directories">Verified Directory Links</a></li>
         </ul>
       </div>
 
       <div>
-        <h4>External Directory Links</h4>
+        <h4>Directory Profiles</h4>
         <ul class="footer-links">
-          <li><a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer">Google Maps Location</a></li>
-          <li><a href="https://www.justdial.com/Deoria/Ambika-Tyres-Near-Ssbl-School-Over-Bridge-Deoria-Kutchery/9999P5568-5568-241016143012-A6L7_BZDET" target="_blank" rel="noopener noreferrer">Justdial (Kutchery / SSBL Road)</a></li>
-          <li><a href="https://www.justdial.com/Deoria/Ambika-Tyre-Near-Food-Junction-Deoria-Sadar/9999P5568-5568-191227140719-C7X7_BZDET" target="_blank" rel="noopener noreferrer">Justdial (Deoria Sadar)</a></li>
-          <li><a href="https://www.indiamart.com/ambika-tyres-deoria/products.html" target="_blank" rel="noopener noreferrer">IndiaMART Product Catalog</a></li>
-          <li><a href="https://magicpin.in/Deoria/Kailashpuri/Autocare/Ambika-Tyres/store/137c25c" target="_blank" rel="noopener noreferrer">Magicpin Store Profile</a></li>
+          <li><a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+          <li><a href="https://www.justdial.com/Deoria/Ambika-Tyres-Near-Ssbl-School-Over-Bridge-Deoria-Kutchery/9999P5568-5568-241016143012-A6L7_BZDET" target="_blank" rel="noopener noreferrer">Justdial Kutchery</a></li>
+          <li><a href="https://www.justdial.com/Deoria/Ambika-Tyre-Near-Food-Junction-Deoria-Sadar/9999P5568-5568-191227140719-C7X7_BZDET" target="_blank" rel="noopener noreferrer">Justdial Sadar</a></li>
+          <li><a href="https://www.indiamart.com/ambika-tyres-deoria/products.html" target="_blank" rel="noopener noreferrer">IndiaMART Catalog</a></li>
+          <li><a href="https://magicpin.in/Deoria/Kailashpuri/Autocare/Ambika-Tyres/store/137c25c" target="_blank" rel="noopener noreferrer">Magicpin Store</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-bottom">
       <span>© 2026 Ambika Tyres, Deoria. All rights reserved.</span>
-      <span>Powered by <a href="https://harsh1991mishra.github.io" target="_blank" rel="noopener noreferrer" style="color: #ffffff; font-weight: 600;">HarsH.AI</a></span>
+      <span>Powered by <a href="https://harsh1991mishra.github.io" target="_blank" rel="noopener noreferrer" style="color:#ffffff; font-weight:600;">HarsH.AI</a></span>
     </div>
   </footer>
 
+  <!-- Login Modal -->
+  <div class="modal-backdrop" id="loginModal">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+        <h3 style="color:var(--secondary);">Sign In to Ambika Tyres</h3>
+        <button type="button" id="closeModalBtn" style="background:none; border:none; font-size:1.3rem; cursor:pointer;">✕</button>
+      </div>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:1.25rem;">
+        Sign in with Google to auto-fill your profile and track your tyre orders, or switch to Admin Mode to update delivery statuses.
+      </p>
+      <div style="display:flex; flex-direction:column; gap:0.75rem;">
+        <button type="button" class="btn btn-dark" id="modalDemoCust">Continue as Customer (Demo)</button>
+        <button type="button" class="btn btn-primary" id="modalDemoAdmin">Continue as Store Admin</button>
+      </div>
+    </div>
+  </div>
+
   <script>
-    document.getElementById("quoteForm").addEventListener("submit", function (e) {
+    // Configure your deployed Google Apps Script Web App URL here to sync with Google Sheets:
+    const GOOGLE_SHEET_WEBAPP_URL = "";
+
+    let currentUser = null;
+    let isAdmin = false;
+
+    const defaultOrders = [
+      {
+        orderId: "AT-2026-101",
+        name: "Rakesh Kumar",
+        phone: "9839011223",
+        address: "Civil Lines, Deoria",
+        item: "MRF ZVTV 165/70 R14 (2 Tyres)",
+        platform: "Website",
+        status: "Out for Delivery"
+      },
+      {
+        orderId: "AT-2026-102",
+        name: "Sandeep Transport",
+        phone: "9415244556",
+        address: "Gorakhpur Road, Deoria",
+        item: "Apollo Commercial 10.00 R20 (4 Tyres)",
+        platform: "IndiaMART",
+        status: "Preparing Order"
+      },
+      {
+        orderId: "AT-2026-103",
+        name: "Amit Tiwari",
+        phone: "9918334455",
+        address: "Kailashpuri Showroom Fitting",
+        item: "CEAT Gripp XL Bike Rear Tyre",
+        platform: "WhatsApp",
+        status: "Order Received"
+      }
+    ];
+
+    function loadOrders() {
+      const saved = localStorage.getItem("ambika_tyres_orders");
+      if (!saved) {
+        localStorage.setItem("ambika_tyres_orders", JSON.stringify(defaultOrders));
+        return defaultOrders;
+      }
+      return JSON.parse(saved);
+    }
+
+    function saveOrders(orders) {
+      localStorage.setItem("ambika_tyres_orders", JSON.stringify(orders));
+    }
+
+    function getStatusClass(status) {
+      if (status === "Order Received") return "status-received";
+      if (status === "Preparing Order") return "status-preparing";
+      if (status === "Out for Delivery") return "status-delivery";
+      return "status-completed";
+    }
+
+    function renderOrders() {
+      const orders = loadOrders();
+      const query = document.getElementById("trackSearchInput").value.trim().toLowerCase();
+      const tbody = document.getElementById("ordersTableBody");
+      tbody.innerHTML = "";
+
+      const filtered = orders.filter(o =>
+        o.orderId.toLowerCase().includes(query) ||
+        o.name.toLowerCase().includes(query) ||
+        o.phone.includes(query)
+      );
+
+      filtered.forEach((order, index) => {
+        const tr = document.createElement("tr");
+        const statusCell = isAdmin
+          ? `<select onchange="updateOrderStatus('${order.orderId}', this.value)" style="padding:0.3rem; border-radius:6px; border:1px solid #cbd5e1; font-size:0.82rem;">
+              <option value="Order Received" ${order.status === "Order Received" ? "selected" : ""}>Order Received</option>
+              <option value="Preparing Order" ${order.status === "Preparing Order" ? "selected" : ""}>Preparing Order</option>
+              <option value="Out for Delivery" ${order.status === "Out for Delivery" ? "selected" : ""}>Out for Delivery</option>
+              <option value="Completed / Fitted" ${order.status === "Completed / Fitted" ? "selected" : ""}>Completed / Fitted</option>
+            </select>`
+          : `<span class="status-pill ${getStatusClass(order.status)}">${order.status}</span>`;
+
+        tr.innerHTML = `
+          <td><strong>${order.orderId}</strong></td>
+          <td>${order.name}<br/><span style="font-size:0.78rem; color:#6b7280;">${order.phone} • ${order.address}</span></td>
+          <td>${order.item}</td>
+          <td>${order.platform}</td>
+          <td>${statusCell}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    window.updateOrderStatus = function(orderId, newStatus) {
+      const orders = loadOrders();
+      const idx = orders.findIndex(o => o.orderId === orderId);
+      if (idx !== -1) {
+        orders[idx].status = newStatus;
+        saveOrders(orders);
+        renderOrders();
+      }
+    };
+
+    function setUserSession(user, adminFlag) {
+      currentUser = user;
+      isAdmin = adminFlag;
+      document.getElementById("userNameDisplay").textContent = user.name;
+      document.getElementById("userEmailDisplay").textContent = user.email;
+      document.getElementById("logoutBtn").style.display = "inline-flex";
+      document.getElementById("roleBadge").textContent = adminFlag ? "Admin Mode (Editable)" : "Customer View";
+      document.getElementById("roleBadge").className = adminFlag ? "status-pill status-received" : "status-pill status-preparing";
+
+      if (user.picture) {
+        document.getElementById("userAvatar").innerHTML = `<img src="${user.picture}" alt="${user.name}" />`;
+      } else {
+        document.getElementById("userAvatar").textContent = user.name.slice(0, 2).toUpperCase();
+      }
+
+      if (!adminFlag && user.name) {
+        document.getElementById("custName").value = user.name;
+      }
+      renderOrders();
+    }
+
+    // Google Identity Services JWT Decoder Callback
+    window.handleGoogleCredentialResponse = function(response) {
+      try {
+        const base64Url = response.credential.split(".")[1];
+        const base64 = base64Url.replace(/-/g, "+").replace(/_/g, "/");
+        const payload = JSON.parse(decodeURIComponent(atob(base64).split("").map(c =>
+          "%" + ("00" + c.charCodeAt(0).toString(16)).slice(-2)
+        ).join("")));
+
+        setUserSession({
+          name: payload.name || "Google User",
+          email: payload.email || "Signed in via Google",
+          picture: payload.picture || ""
+        }, false);
+      } catch (err) {
+        console.error("Google login decode error:", err);
+      }
+    };
+
+    // Order Submission + Google Sheets Sync
+    document.getElementById("orderForm").addEventListener("submit", async function(e) {
       e.preventDefault();
-      const vehicle = document.getElementById("vehicleType").value;
-      const size = document.getElementById("tyreSize").value.trim();
-      const brand = document.getElementById("prefBrand").value;
+      const orders = loadOrders();
+      const newOrder = {
+        orderId: "AT-2026-" + (101 + orders.length),
+        name: document.getElementById("custName").value.trim(),
+        phone: document.getElementById("custPhone").value.trim(),
+        address: document.getElementById("custAddress").value.trim(),
+        item: document.getElementById("orderBrand").value.trim(),
+        platform: document.getElementById("orderSource").value,
+        status: "Order Received"
+      };
 
-      const msg =
-        "Hello Ambika Tyres Deoria,%0A" +
-        "I need a tyre price quote:%0A" +
-        "• Vehicle: " + encodeURIComponent(vehicle) + "%0A" +
-        "• Tyre Size / Model: " + encodeURIComponent(size) + "%0A" +
-        "• Preferred Brand: " + encodeURIComponent(brand);
+      orders.unshift(newOrder);
+      saveOrders(orders);
+      renderOrders();
 
-      window.open("https://wa.me/919451762098?text=" + msg, "_blank", "noopener,noreferrer");
+      const statusEl = document.getElementById("syncStatusMsg");
+      if (GOOGLE_SHEET_WEBAPP_URL) {
+        try {
+          await fetch(GOOGLE_SHEET_WEBAPP_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(newOrder)
+          });
+          statusEl.textContent = `✓ Order ${newOrder.orderId} saved and synced to Google Sheets!`;
+        } catch (err) {
+          statusEl.textContent = `✓ Order ${newOrder.orderId} saved locally (check Google Sheet URL).`;
+        }
+      } else {
+        statusEl.textContent = `✓ Order ${newOrder.orderId} added to tracker! Add your Google Apps Script URL below to enable live Google Sheet sync.`;
+      }
+
+      this.reset();
     });
+
+    // Event Listeners
+    document.getElementById("trackSearchInput").addEventListener("input", renderOrders);
+    document.getElementById("refreshOrdersBtn").addEventListener("click", renderOrders);
+
+    document.getElementById("demoCustomerBtn").addEventListener("click", () => {
+      setUserSession({ name: "Harsh Mishra", email: "customer@gmail.com (Google Demo)", picture: "" }, false);
+    });
+
+    document.getElementById("demoAdminBtn").addEventListener("click", () => {
+      setUserSession({ name: "Anchal Mishra (Admin)", email: "admin@ambikatyres.in", picture: "" }, true);
+    });
+
+    document.getElementById("logoutBtn").addEventListener("click", () => {
+      currentUser = null;
+      isAdmin = false;
+      document.getElementById("userNameDisplay").textContent = "Guest Visitor";
+      document.getElementById("userEmailDisplay").textContent = "Sign in with Google or Demo Account to sync orders";
+      document.getElementById("userAvatar").textContent = "AT";
+      document.getElementById("logoutBtn").style.display = "none";
+      document.getElementById("roleBadge").textContent = "Customer View";
+      document.getElementById("roleBadge").className = "status-pill status-preparing";
+      renderOrders();
+    });
+
+    // Modal controls
+    const modal = document.getElementById("loginModal");
+    document.getElementById("openLoginBtn").addEventListener("click", () => modal.classList.add("active"));
+    document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.remove("active"));
+    document.getElementById("modalDemoCust").addEventListener("click", () => {
+      setUserSession({ name: "Harsh Mishra", email: "customer@gmail.com (Google Demo)", picture: "" }, false);
+      modal.classList.remove("active");
+    });
+    document.getElementById("modalDemoAdmin").addEventListener("click", () => {
+      setUserSession({ name: "Anchal Mishra (Admin)", email: "admin@ambikatyres.in", picture: "" }, true);
+      modal.classList.remove("active");
+    });
+
+    renderOrders();
+  </script>
+</body>
+</html>
+tml>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ambika Tyres Deoria | Multi-Brand Tyre Showroom & Order Portal</title>
+  <meta name="description" content="Ambika Tyres in Kailashpuri, Deoria (Opposite S.S.B.L Inter College, Gorakhpur Road). Authorized dealer for MRF, Apollo, CEAT, Bridgestone tyres with online order tracking." />
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <style>
+    :root {
+      --primary: #d9232e;
+      --primary-dark: #a8151e;
+      --secondary: #111827;
+      --accent: #f59e0b;
+      --bg-light: #f8fafc;
+      --bg-card: #ffffff;
+      --text-main: #1f2937;
+      --text-muted: #6b7280;
+      --border: #e5e7eb;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-main);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    /* Top Bar */
+    .top-bar {
+      background-color: var(--secondary);
+      color: #e5e7eb;
+      font-size: 0.85rem;
+      padding: 0.5rem 1.5rem;
+    }
+    .top-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    /* Header */
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .brand-text h1 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--secondary);
+      line-height: 1.1;
+    }
+    .brand-text p {
+      font-size: 0.75rem;
+      color: var(--primary);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .nav-links {
+      display: flex;
+      gap: 1.4rem;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .nav-links a:hover { color: var(--primary); }
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.6rem 1.15rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: none;
+    }
+    .btn-primary { background-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover { background-color: var(--primary-dark); }
+    .btn-whatsapp { background-color: #16a34a; color: #ffffff; }
+    .btn-whatsapp:hover { background-color: #15803d; }
+    .btn-outline { background-color: transparent; border: 1.5px solid #ffffff; color: #ffffff; }
+    .btn-outline:hover { background-color: rgba(255, 255, 255, 0.12); }
+    .btn-dark { background-color: var(--secondary); color: #ffffff; }
+    .btn-dark:hover { background-color: #1f2937; }
+    .btn-light { background-color: #f3f4f6; color: var(--secondary); border: 1px solid #d1d5db; }
+    .btn-light:hover { background-color: #e5e7eb; }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at top right, #2a1215 0%, var(--secondary) 65%);
+      color: #ffffff;
+      padding: 4rem 1.5rem;
+    }
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background-color: rgba(217, 35, 46, 0.2);
+      border: 1px solid rgba(217, 35, 46, 0.5);
+      color: #fca5a5;
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-bottom: 1.1rem;
+      text-transform: uppercase;
+    }
+    .hero h2 {
+      font-size: 2.65rem;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1.1rem;
+    }
+    .hero h2 span { color: var(--primary); }
+    .hero p { color: #d1d5db; font-size: 1.05rem; margin-bottom: 1.75rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.85rem; margin-bottom: 1.75rem; }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 1.25rem;
+    }
+    .stat-item strong { display: block; font-size: 1.35rem; color: #ffffff; }
+    .stat-item span { font-size: 0.8rem; color: #9ca3af; }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      padding: 1.75rem;
+    }
+    .hero-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      padding-bottom: 0.65rem;
+    }
+    .info-list { list-style: none; display: flex; flex-direction: column; gap: 0.85rem; font-size: 0.92rem; }
+    .info-list li strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      color: #9ca3af;
+    }
+
+    /* Sections */
+    section { padding: 4rem 1.5rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+    .section-header { text-align: center; max-width: 680px; margin: 0 auto 2.75rem auto; }
+    .section-header span {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .section-header h3 { font-size: 1.95rem; font-weight: 800; color: var(--secondary); margin: 0.3rem 0 0.65rem; }
+    .section-header p { color: var(--text-muted); }
+
+    /* Visual Showroom Gallery (Embedded Custom SVG Illustrations) */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 1.5rem;
+    }
+    .gallery-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .gallery-visual {
+      width: 100%;
+      height: 190px;
+      display: block;
+      background: #111827;
+    }
+    .gallery-caption { padding: 1.2rem; }
+    .gallery-caption h4 { font-size: 1.08rem; color: var(--secondary); margin-bottom: 0.3rem; }
+    .gallery-caption p { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* Brands */
+    .brands-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+    }
+    .brand-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+      text-align: center;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .brand-card:hover { transform: translateY(-3px); border-color: var(--primary); }
+    .brand-card h4 { font-size: 1.35rem; font-weight: 800; color: var(--secondary); margin-bottom: 0.35rem; }
+    .brand-card p { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* Portal & Google Sheets Order Tracking */
+    .portal-section {
+      background-color: #ffffff;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .auth-banner {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .user-profile {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+    .user-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .user-avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+    .portal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 2rem;
+      align-items: start;
+    }
+    .panel-box {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+    }
+    .panel-box h4 { font-size: 1.25rem; color: var(--secondary); margin-bottom: 0.4rem; }
+    .panel-box p.sub { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 1.25rem; }
+
+    .form-group { margin-bottom: 0.95rem; }
+    .form-group label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 0.3rem; color: var(--secondary); }
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 0.65rem 0.85rem;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      background: #ffffff;
+    }
+
+    /* Order Table */
+    .table-wrap { overflow-x: auto; margin-top: 1rem; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; border-radius: 10px; overflow: hidden; font-size: 0.88rem; }
+    th, td { padding: 0.75rem 0.9rem; text-align: left; border-bottom: 1px solid var(--border); }
+    th { background: #f1f5f9; font-weight: 700; color: var(--secondary); }
+    .status-pill {
+      display: inline-block;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+    }
+    .status-received { background: #fef3c7; color: #92400e; }
+    .status-preparing { background: #dbeafe; color: #1e40af; }
+    .status-delivery { background: #e0e7ff; color: #3730a3; }
+    .status-completed { background: #dcfce7; color: #166534; }
+
+    /* Setup Accordion */
+    details.setup-guide {
+      margin-top: 1.5rem;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      font-size: 0.88rem;
+    }
+    details.setup-guide summary {
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--secondary);
+    }
+    pre.code-snippet {
+      background: #111827;
+      color: #e5e7eb;
+      padding: 0.9rem;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-size: 0.8rem;
+      margin-top: 0.75rem;
+    }
+
+    /* External Directories & Location */
+    .directory-box { display: flex; flex-direction: column; gap: 0.9rem; }
+    .directory-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.15rem 1.4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .directory-card:hover { border-color: var(--primary); }
+    .dir-badge {
+      background: #fee2e2;
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.3rem 0.7rem;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--secondary);
+      color: #d1d5db;
+      padding: 3.25rem 1.5rem 2rem;
+    }
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .footer-grid h4 { color: #ffffff; margin-bottom: 0.9rem; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.88rem; }
+    .footer-links a:hover { color: #ffffff; text-decoration: underline; }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 1.5rem auto 0;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.84rem;
+      color: #9ca3af;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 24, 39, 0.65);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-backdrop.active { display: flex; }
+    .modal-card {
+      background: #ffffff;
+      border-radius: 14px;
+      max-width: 440px;
+      width: 100%;
+      padding: 1.75rem;
+      box-shadow: 0 20px 35px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner, .portal-grid, .footer-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero h2 { font-size: 2.05rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <span>📍 Opposite S.S.B.L. Inter College, Gorakhpur Road, Kailashpuri, Deoria (UP)</span>
+      <span>🕘 Mon–Sun: 9:00 AM – 8:00 PM | 📞 +91 94517 62098</span>
+    </div>
+  </div>
+
+  <!-- Header with Embedded Custom SVG Logo -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <!-- Custom Embedded Brand Logo SVG -->
+        <svg width="48" height="48" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ambika Tyres Logo">
+          <rect width="64" height="64" rx="14" fill="#111827"/>
+          <circle cx="32" cy="32" r="22" stroke="#D9232E" stroke-width="6" stroke-dasharray="7 3"/>
+          <circle cx="32" cy="32" r="14" stroke="#F59E0B" stroke-width="2.5"/>
+          <circle cx="32" cy="32" r="6" fill="#FFFFFF"/>
+          <path d="M32 10V18M32 46V54M10 32H18M46 32H54" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <h1>AMBIKA TYRES</h1>
+          <p>Deoria • Est. 2018</p>
+        </div>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#showroom">Showroom Gallery</a>
+        <a href="#brands">Brands</a>
+        <a href="#order-portal">Order &amp; Track</a>
+        <a href="#directories">Verified Links</a>
+      </nav>
+
+      <div class="nav-cta">
+        <button type="button" class="btn btn-light" id="openLoginBtn">👤 Customer / Admin Login</button>
+        <a href="tel:+919451762098" class="btn btn-primary">Call Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">Authorized Tyre Showroom • Gorakhpur Road, Deoria</span>
+        <h2>Genuine Tyres &amp; Live Order Tracking in <span>Deoria</span></h2>
+        <p>
+          Opposite S.S.B.L. Inter College, Kailashpuri. Shop MRF, Apollo, CEAT, and Bridgestone tyres for cars, bikes, and commercial vehicles — book online and track your order status in real time.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#order-portal" class="btn btn-primary">🛒 Place &amp; Track Order</a>
+          <a href="https://wa.me/919451762098?text=Hello%20Ambika%20Tyres%20Deoria%2C%20I%20want%20to%20enquire%20about%20tyres." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">💬 WhatsApp Quote</a>
+          <a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer" class="btn btn-outline">🗺️ Google Maps</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>Est. 2018</strong>
+            <span>Trusted in Deoria</span>
+          </div>
+          <div class="stat-item">
+            <strong>4+ Brands</strong>
+            <span>MRF, Apollo, CEAT, Bridgestone</span>
+          </div>
+          <div class="stat-item">
+            <strong>Google Sync</strong>
+            <span>Live Sheet Order Tracking</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Store &amp; Billing Details</h3>
+        <ul class="info-list">
+          <li>
+            <strong>Main Showroom Address</strong>
+            In front of S.S.B.L. Inter College, MDR 21E, Gorakhpur Road, Near Over Bridge, Kailashpuri / Kutchery, Deoria, UP 274001 / 274806
+          </li>
+          <li>
+            <strong>Sadar Branch</strong>
+            Near Food Junction, Deoria Sadar Railway Station Road, Deoria
+          </li>
+          <li>
+            <strong>Contact &amp; Proprietor</strong>
+            Anchal Mishra — <a href="tel:+919451762098" style="color:#fca5a5; font-weight:700;">+91 94517 62098</a>
+          </li>
+          <li>
+            <strong>GSTIN &amp; Payments</strong>
+            09GCYPM3825H1ZU • UPI &amp; Cash Accepted
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Embedded Visual Showroom & Service Photos (Self-Contained SVG Artworks) -->
+  <section id="showroom">
+    <div class="container">
+      <div class="section-header">
+        <span>Visual Showcase</span>
+        <h3>Showroom, Stock &amp; On-Site Services</h3>
+        <p>Explore our tyre range, commercial fleet solutions, and quick fitting bay in Deoria.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Card 1: Showroom Storefront Graphic -->
+        <div class="gallery-card">
+          <svg class="gallery-visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1e293b"/>
+                <stop offset="100%" stop-color="#0f172a"/>
+              </linearGradient>
+            </defs>
+            <rect width="400" height="220" fill="url(#sky)"/>
+            <rect x="25" y="45" width="350" height="145" rx="8" fill="#1f2937" stroke="#374151" stroke-width="2"/>
+            <rect x="25" y="45" width="350" height="42" rx="6" fill="#d9232e"/>
+            <text x="200" y="72" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="800" text-anchor="middle">AMBIKA TYRES • DEORIA</text>
+            <text x="200" y="102" fill="#f59e0b" font-family="sans-serif" font-size="10" font-weight="700" text-anchor="middle">MRF • APOLLO • CEAT • BRIDGESTONE</text>
+            <!-- Stacked Tyres Graphic -->
+            <circle cx="95" cy="148" r="28" fill="#111827" stroke="#9ca3af" stroke-width="6"/>
+            <circle cx="95" cy="148" r="12" fill="#374151"/>
+            <circle cx="165" cy="148" r="28" fill="#111827" stroke="#9ca3af" stroke-width="6"/>
+            <circle cx="165" cy="148" r="12" fill="#374151"/>
+            <circle cx="235" cy="148" r="28" fill="#111827" stroke="#9ca3af" stroke-width="6"/>
+            <circle cx="235" cy="148" r="12" fill="#374151"/>
+            <circle cx="305" cy="148" r="28" fill="#111827" stroke="#9ca3af" stroke-width="6"/>
+            <circle cx="305" cy="148" r="12" fill="#374151"/>
+            <rect x="0" y="190" width="400" height="30" fill="#090d16"/>
+            <text x="200" y="209" fill="#9ca3af" font-family="sans-serif" font-size="10" text-anchor="middle">Opp. S.S.B.L. Inter College, Gorakhpur Road, Kailashpuri</text>
+          </svg>
+          <div class="gallery-caption">
+            <h4>Kailashpuri Main Showroom</h4>
+            <p>Full range of tubeless car radials, bike tyres, and inner tubes ready for immediate pickup.</p>
+          </div>
+        </div>
+
+        <!-- Card 2: Car & SUV Performance Radials -->
+        <div class="gallery-card">
+          <svg class="gallery-visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="220" fill="#111827"/>
+            <circle cx="200" cy="110" r="76" fill="#1f2937" stroke="#d9232e" stroke-width="10" stroke-dasharray="12 5"/>
+            <circle cx="200" cy="110" r="52" fill="#0f172a" stroke="#e5e7eb" stroke-width="4"/>
+            <circle cx="200" cy="110" r="18" fill="#d9232e"/>
+            <line x1="200" y1="58" x2="200" y2="162" stroke="#9ca3af" stroke-width="4"/>
+            <line x1="148" y1="110" x2="252" y2="110" stroke="#9ca3af" stroke-width="4"/>
+            <line x1="163" y1="73" x2="237" y2="147" stroke="#9ca3af" stroke-width="4"/>
+            <line x1="237" y1="73" x2="163" y2="147" stroke="#9ca3af" stroke-width="4"/>
+            <text x="200" y="205" fill="#f3f4f6" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">TUBELESS PASSENGER &amp; SUV RADIALS</text>
+          </svg>
+          <div class="gallery-caption">
+            <h4>Car &amp; SUV Tubeless Tyres</h4>
+            <p>All-weather grip and highway comfort tyres from MRF, Bridgestone, CEAT, and Apollo.</p>
+          </div>
+        </div>
+
+        <!-- Card 3: Commercial & Industrial Tyres -->
+        <div class="gallery-card">
+          <svg class="gallery-visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="220" fill="#18181b"/>
+            <rect x="65" y="65" width="180" height="80" rx="8" fill="#d9232e"/>
+            <rect x="245" y="88" width="75" height="57" rx="6" fill="#f59e0b"/>
+            <rect x="265" y="96" width="42" height="24" rx="3" fill="#111827"/>
+            <circle cx="115" cy="152" r="24" fill="#09090b" stroke="#d4d4d8" stroke-width="6"/>
+            <circle cx="185" cy="152" r="24" fill="#09090b" stroke="#d4d4d8" stroke-width="6"/>
+            <circle cx="282" cy="152" r="24" fill="#09090b" stroke="#d4d4d8" stroke-width="6"/>
+            <text x="155" y="110" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="800" text-anchor="middle">HEAVY DUTY FLEET</text>
+            <text x="200" y="205" fill="#f3f4f6" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">TRUCK, TRACTOR &amp; SOLID RUBBER TYRES</text>
+          </svg>
+          <div class="gallery-caption">
+            <h4>Commercial &amp; Solid Rubber Tyres</h4>
+            <p>High-load tyres and heavy-duty butyl tubes for transport trucks, LCVs, and tractors.</p>
+          </div>
+        </div>
+
+        <!-- Card 4: On-Site Mechanic Service -->
+        <div class="gallery-card">
+          <svg class="gallery-visual" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <rect width="400" height="220" fill="#0f172a"/>
+            <circle cx="200" cy="105" r="64" fill="#1e293b" stroke="#16a34a" stroke-width="4"/>
+            <path d="M175 105L192 122L228 86" stroke="#22c55e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <text x="200" y="192" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700" text-anchor="middle">ON-SITE MECHANIC &amp; SAME-DAY DELIVERY</text>
+          </svg>
+          <div class="gallery-caption">
+            <h4>Quick Fitting &amp; Local Delivery</h4>
+            <p>Fast on-site installation at our Gorakhpur Road bay plus local dispatch across Deoria.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands Section -->
+  <section id="brands" style="padding-top: 0;">
+    <div class="container">
+      <div class="brands-grid">
+        <div class="brand-card">
+          <h4>MRF TYRES</h4>
+          <p>ZVTS, ZVTV, Wanderer Tubeless &amp; Tube-Type tyres for cars, SUVs, and two-wheelers.</p>
+        </div>
+        <div class="brand-card">
+          <h4>APOLLO TYRES</h4>
+          <p>Commercial vehicle tyres, passenger radials, and heavy-load transport tyres.</p>
+        </div>
+        <div class="brand-card">
+          <h4>CEAT TYRES</h4>
+          <p>High-grip tyres engineered for Indian highways and rural roads.</p>
+        </div>
+        <div class="brand-card">
+          <h4>BRIDGESTONE</h4>
+          <p>Premium low-noise touring and long-life passenger car radial tyres.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Login & Google Sheets Order Booking + Tracking Portal -->
+  <section id="order-portal" class="portal-section">
+    <div class="container">
+      <div class="section-header">
+        <span>Customer &amp; Admin Portal</span>
+        <h3>Google Sign-In &amp; Live Order Tracking</h3>
+        <p>Sign in with Google to place tyre orders, sync customer details directly to Google Sheets, and track delivery status.</p>
+      </div>
+
+      <!-- Auth Status Bar -->
+      <div class="auth-banner">
+        <div class="user-profile">
+          <div class="user-avatar" id="userAvatar">AT</div>
+          <div>
+            <strong id="userNameDisplay" style="display:block; color: var(--secondary);">Guest Visitor</strong>
+            <span id="userEmailDisplay" style="font-size: 0.84rem; color: var(--text-muted);">Sign in with Google or Demo Account to sync orders</span>
+          </div>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+          <!-- Google Identity Services Container -->
+          <div id="g_id_onload"
+               data-client_id="YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com"
+               data-callback="handleGoogleCredentialResponse"
+               data-auto_prompt="false">
+          </div>
+          <div class="g_id_signin" data-type="standard" data-shape="rectangular" data-theme="outline" data-text="signin_with" data-size="medium"></div>
+
+          <button type="button" class="btn btn-dark" id="demoCustomerBtn">Demo Customer Login</button>
+          <button type="button" class="btn btn-primary" id="demoAdminBtn">Admin Mode</button>
+          <button type="button" class="btn btn-light" id="logoutBtn" style="display:none;">Sign Out</button>
+        </div>
+      </div>
+
+      <div class="portal-grid">
+        <!-- Order Placement Form -->
+        <div class="panel-box">
+          <h4>Place Tyre Order / Booking</h4>
+          <p class="sub">Orders save to your live tracker and sync automatically to Google Sheets when your Apps Script URL is connected.</p>
+
+          <form id="orderForm">
+            <div class="form-group">
+              <label for="custName">Customer Full Name</label>
+              <input type="text" id="custName" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="custPhone">Mobile / WhatsApp Number</label>
+              <input type="tel" id="custPhone" placeholder="e.g. 9876543210" required />
+            </div>
+
+            <div class="form-group">
+              <label for="custAddress">Delivery / Fitting Location in Deoria</label>
+              <input type="text" id="custAddress" placeholder="e.g. Kailashpuri / Civil Lines / At Showroom" required />
+            </div>
+
+            <div class="form-group">
+              <label for="orderBrand">Brand &amp; Tyre Size</label>
+              <input type="text" id="orderBrand" placeholder="e.g. MRF 165/70 R14 (Qty: 2)" required />
+            </div>
+
+            <div class="form-group">
+              <label for="orderSource">Order Platform</label>
+              <select id="orderSource">
+                <option value="Website">Website Direct</option>
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="IndiaMART">IndiaMART</option>
+                <option value="Justdial">Justdial</option>
+                <option value="Walk-In">Showroom Walk-In</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 0.8rem;">
+              Submit Order &amp; Sync to Google Sheet
+            </button>
+            <p id="syncStatusMsg" style="font-size: 0.82rem; color: #16a34a; margin-top: 0.6rem; font-weight: 600;"></p>
+          </form>
+        </div>
+
+        <!-- Live Order Tracking Table -->
+        <div class="panel-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+            <h4>Live Order Tracker</h4>
+            <span id="roleBadge" class="status-pill status-preparing">Customer View</span>
+          </div>
+          <p class="sub">Track real-time order progress from <strong>Order Received</strong> → <strong>Preparing Order</strong> → <strong>Out for Delivery / Fitting</strong>.</p>
+
+          <div style="display:flex; gap:0.5rem; margin-bottom:1rem;">
+            <input type="text" id="trackSearchInput" placeholder="Search by Order ID, Name, or Phone..." style="flex:1; padding:0.55rem 0.8rem; border:1px solid #d1d5db; border-radius:8px;" />
+            <button type="button" class="btn btn-dark" id="refreshOrdersBtn">Refresh</button>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer &amp; Phone</th>
+                  <th>Tyre Details</th>
+                  <th>Platform</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="ordersTableBody">
+                <!-- Populated dynamically via JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Google Apps Script Connection Setup -->
+          <details class="setup-guide">
+            <summary>⚙️ Connect Your Google Sheet &amp; Google Client ID (1-Minute Setup)</summary>
+            <p style="margin-top:0.5rem; color:var(--text-muted);">
+              1. Replace <code>YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com</code> in this file with your Google Cloud OAuth Client ID.<br/>
+              2. Create a Google Sheet with columns: <code>OrderID | Timestamp | Name | Phone | Address | Item | Platform | Status</code>.<br/>
+              3. Open <strong>Extensions → Apps Script</strong> in your Google Sheet, paste the code below, deploy as a Web App (Access: Anyone), and paste your Web App URL into <code>GOOGLE_SHEET_WEBAPP_URL</code> in the script section.
+            </p>
+            <pre class="code-snippet">function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var data = JSON.parse(e.postData.contents);
+  sheet.appendRow([
+    data.orderId, new Date(), data.name, data.phone,
+    data.address, data.item, data.platform, data.status
+  ]);
+  return ContentService.createTextOutput(JSON.stringify({result: "success"}))
+    .setMimeType(ContentService.MimeType.JSON);
+}</pre>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verified External Links -->
+  <section id="directories">
+    <div class="container">
+      <div class="section-header">
+        <span>Official Listings</span>
+        <h3>Verified Business Profiles &amp; Maps</h3>
+        <p>Access Ambika Tyres across Google Maps, Justdial, IndiaMART, and Magicpin.</p>
+      </div>
+
+      <div class="directory-box">
+        <a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>Google Maps — Kailashpuri, Deoria</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">In front of S.S.B.L. Inter College, MDR 21E, Gorakhpur Road, Deoria</p>
+          </div>
+          <span class="dir-badge">Open Map ↗</span>
+        </a>
+
+        <a href="https://www.justdial.com/Deoria/Ambika-Tyres-Near-Ssbl-School-Over-Bridge-Deoria-Kutchery/9999P5568-5568-241016143012-A6L7_BZDET" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>Justdial — Deoria Kutchery (Gorakhpur Road)</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">Commercial Vehicle &amp; Apollo Tyre Dealer near SSBL School Over Bridge</p>
+          </div>
+          <span class="dir-badge">Justdial ↗</span>
+        </a>
+
+        <a href="https://www.justdial.com/Deoria/Ambika-Tyre-Near-Food-Junction-Deoria-Sadar/9999P5568-5568-191227140719-C7X7_BZDET" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>Justdial — Deoria Sadar (Near Food Junction)</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">MRF &amp; CEAT Car Tubeless Tyre catalogue near Deoria Sadar Station</p>
+          </div>
+          <span class="dir-badge">Sadar Branch ↗</span>
+        </a>
+
+        <a href="https://www.indiamart.com/ambika-tyres-deoria/products.html" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>IndiaMART Verified Storefront</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">Solid Rubber Tyres, Car Inner Tubes &amp; Bulk Orders (GST: 09GCYPM3825H1ZU)</p>
+          </div>
+          <span class="dir-badge">IndiaMART ↗</span>
+        </a>
+
+        <a href="https://magicpin.in/Deoria/Kailashpuri/Autocare/Ambika-Tyres/store/137c25c" target="_blank" rel="noopener noreferrer" class="directory-card">
+          <div>
+            <strong>Magicpin Autocare Listing</strong>
+            <p style="font-size:0.86rem; color:var(--text-muted);">Kailashpuri store details and local directions</p>
+          </div>
+          <span class="dir-badge">Magicpin ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h4>AMBIKA TYRES — DEORIA</h4>
+        <p style="font-size:0.88rem; margin-bottom:0.85rem;">
+          Authorized dealer for MRF, Apollo, CEAT, and Bridgestone tyres in Deoria since 2018. Opposite S.S.B.L. Inter College, Gorakhpur Road, Kailashpuri, Deoria (UP).
+        </p>
+        <p style="font-size:0.83rem; color:#9ca3af;">GSTIN: 09GCYPM3825H1ZU • Phone: +91 94517 62098</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#showroom">Showroom Gallery</a></li>
+          <li><a href="#brands">Tyre Brands</a></li>
+          <li><a href="#order-portal">Order &amp; Google Sheet Tracker</a></li>
+          <li><a href="#directories">Verified Directory Links</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Directory Profiles</h4>
+        <ul class="footer-links">
+          <li><a href="https://maps.google.com/maps?cid=5204293971126510330" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+          <li><a href="https://www.justdial.com/Deoria/Ambika-Tyres-Near-Ssbl-School-Over-Bridge-Deoria-Kutchery/9999P5568-5568-241016143012-A6L7_BZDET" target="_blank" rel="noopener noreferrer">Justdial Kutchery</a></li>
+          <li><a href="https://www.justdial.com/Deoria/Ambika-Tyre-Near-Food-Junction-Deoria-Sadar/9999P5568-5568-191227140719-C7X7_BZDET" target="_blank" rel="noopener noreferrer">Justdial Sadar</a></li>
+          <li><a href="https://www.indiamart.com/ambika-tyres-deoria/products.html" target="_blank" rel="noopener noreferrer">IndiaMART Catalog</a></li>
+          <li><a href="https://magicpin.in/Deoria/Kailashpuri/Autocare/Ambika-Tyres/store/137c25c" target="_blank" rel="noopener noreferrer">Magicpin Store</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Ambika Tyres, Deoria. All rights reserved.</span>
+      <span>Powered by <a href="https://harsh1991mishra.github.io" target="_blank" rel="noopener noreferrer" style="color:#ffffff; font-weight:600;">HarsH.AI</a></span>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal-backdrop" id="loginModal">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+        <h3 style="color:var(--secondary);">Sign In to Ambika Tyres</h3>
+        <button type="button" id="closeModalBtn" style="background:none; border:none; font-size:1.3rem; cursor:pointer;">✕</button>
+      </div>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:1.25rem;">
+        Sign in with Google to auto-fill your profile and track your tyre orders, or switch to Admin Mode to update delivery statuses.
+      </p>
+      <div style="display:flex; flex-direction:column; gap:0.75rem;">
+        <button type="button" class="btn btn-dark" id="modalDemoCust">Continue as Customer (Demo)</button>
+        <button type="button" class="btn btn-primary" id="modalDemoAdmin">Continue as Store Admin</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Configure your deployed Google Apps Script Web App URL here to sync with Google Sheets:
+    const GOOGLE_SHEET_WEBAPP_URL = "";
+
+    let currentUser = null;
+    let isAdmin = false;
+
+    const defaultOrders = [
+      {
+        orderId: "AT-2026-101",
+        name: "Rakesh Kumar",
+        phone: "9839011223",
+        address: "Civil Lines, Deoria",
+        item: "MRF ZVTV 165/70 R14 (2 Tyres)",
+        platform: "Website",
+        status: "Out for Delivery"
+      },
+      {
+        orderId: "AT-2026-102",
+        name: "Sandeep Transport",
+        phone: "9415244556",
+        address: "Gorakhpur Road, Deoria",
+        item: "Apollo Commercial 10.00 R20 (4 Tyres)",
+        platform: "IndiaMART",
+        status: "Preparing Order"
+      },
+      {
+        orderId: "AT-2026-103",
+        name: "Amit Tiwari",
+        phone: "9918334455",
+        address: "Kailashpuri Showroom Fitting",
+        item: "CEAT Gripp XL Bike Rear Tyre",
+        platform: "WhatsApp",
+        status: "Order Received"
+      }
+    ];
+
+    function loadOrders() {
+      const saved = localStorage.getItem("ambika_tyres_orders");
+      if (!saved) {
+        localStorage.setItem("ambika_tyres_orders", JSON.stringify(defaultOrders));
+        return defaultOrders;
+      }
+      return JSON.parse(saved);
+    }
+
+    function saveOrders(orders) {
+      localStorage.setItem("ambika_tyres_orders", JSON.stringify(orders));
+    }
+
+    function getStatusClass(status) {
+      if (status === "Order Received") return "status-received";
+      if (status === "Preparing Order") return "status-preparing";
+      if (status === "Out for Delivery") return "status-delivery";
+      return "status-completed";
+    }
+
+    function renderOrders() {
+      const orders = loadOrders();
+      const query = document.getElementById("trackSearchInput").value.trim().toLowerCase();
+      const tbody = document.getElementById("ordersTableBody");
+      tbody.innerHTML = "";
+
+      const filtered = orders.filter(o =>
+        o.orderId.toLowerCase().includes(query) ||
+        o.name.toLowerCase().includes(query) ||
+        o.phone.includes(query)
+      );
+
+      filtered.forEach((order, index) => {
+        const tr = document.createElement("tr");
+        const statusCell = isAdmin
+          ? `<select onchange="updateOrderStatus('${order.orderId}', this.value)" style="padding:0.3rem; border-radius:6px; border:1px solid #cbd5e1; font-size:0.82rem;">
+              <option value="Order Received" ${order.status === "Order Received" ? "selected" : ""}>Order Received</option>
+              <option value="Preparing Order" ${order.status === "Preparing Order" ? "selected" : ""}>Preparing Order</option>
+              <option value="Out for Delivery" ${order.status === "Out for Delivery" ? "selected" : ""}>Out for Delivery</option>
+              <option value="Completed / Fitted" ${order.status === "Completed / Fitted" ? "selected" : ""}>Completed / Fitted</option>
+            </select>`
+          : `<span class="status-pill ${getStatusClass(order.status)}">${order.status}</span>`;
+
+        tr.innerHTML = `
+          <td><strong>${order.orderId}</strong></td>
+          <td>${order.name}<br/><span style="font-size:0.78rem; color:#6b7280;">${order.phone} • ${order.address}</span></td>
+          <td>${order.item}</td>
+          <td>${order.platform}</td>
+          <td>${statusCell}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+    }
+
+    window.updateOrderStatus = function(orderId, newStatus) {
+      const orders = loadOrders();
+      const idx = orders.findIndex(o => o.orderId === orderId);
+      if (idx !== -1) {
+        orders[idx].status = newStatus;
+        saveOrders(orders);
+        renderOrders();
+      }
+    };
+
+    function setUserSession(user, adminFlag) {
+      currentUser = user;
+      isAdmin = adminFlag;
+      document.getElementById("userNameDisplay").textContent = user.name;
+      document.getElementById("userEmailDisplay").textContent = user.email;
+      document.getElementById("logoutBtn").style.display = "inline-flex";
+      document.getElementById("roleBadge").textContent = adminFlag ? "Admin Mode (Editable)" : "Customer View";
+      document.getElementById("roleBadge").className = adminFlag ? "status-pill status-received" : "status-pill status-preparing";
+
+      if (user.picture) {
+        document.getElementById("userAvatar").innerHTML = `<img src="${user.picture}" alt="${user.name}" />`;
+      } else {
+        document.getElementById("userAvatar").textContent = user.name.slice(0, 2).toUpperCase();
+      }
+
+      if (!adminFlag && user.name) {
+        document.getElementById("custName").value = user.name;
+      }
+      renderOrders();
+    }
+
+    // Google Identity Services JWT Decoder Callback
+    window.handleGoogleCredentialResponse = function(response) {
+      try {
+        const base64Url = response.credential.split(".")[1];
+        const base64 = base64Url.replace(/-/g, "+").replace(/_/g, "/");
+        const payload = JSON.parse(decodeURIComponent(atob(base64).split("").map(c =>
+          "%" + ("00" + c.charCodeAt(0).toString(16)).slice(-2)
+        ).join("")));
+
+        setUserSession({
+          name: payload.name || "Google User",
+          email: payload.email || "Signed in via Google",
+          picture: payload.picture || ""
+        }, false);
+      } catch (err) {
+        console.error("Google login decode error:", err);
+      }
+    };
+
+    // Order Submission + Google Sheets Sync
+    document.getElementById("orderForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+      const orders = loadOrders();
+      const newOrder = {
+        orderId: "AT-2026-" + (101 + orders.length),
+        name: document.getElementById("custName").value.trim(),
+        phone: document.getElementById("custPhone").value.trim(),
+        address: document.getElementById("custAddress").value.trim(),
+        item: document.getElementById("orderBrand").value.trim(),
+        platform: document.getElementById("orderSource").value,
+        status: "Order Received"
+      };
+
+      orders.unshift(newOrder);
+      saveOrders(orders);
+      renderOrders();
+
+      const statusEl = document.getElementById("syncStatusMsg");
+      if (GOOGLE_SHEET_WEBAPP_URL) {
+        try {
+          await fetch(GOOGLE_SHEET_WEBAPP_URL, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(newOrder)
+          });
+          statusEl.textContent = `✓ Order ${newOrder.orderId} saved and synced to Google Sheets!`;
+        } catch (err) {
+          statusEl.textContent = `✓ Order ${newOrder.orderId} saved locally (check Google Sheet URL).`;
+        }
+      } else {
+        statusEl.textContent = `✓ Order ${newOrder.orderId} added to tracker! Add your Google Apps Script URL below to enable live Google Sheet sync.`;
+      }
+
+      this.reset();
+    });
+
+    // Event Listeners
+    document.getElementById("trackSearchInput").addEventListener("input", renderOrders);
+    document.getElementById("refreshOrdersBtn").addEventListener("click", renderOrders);
+
+    document.getElementById("demoCustomerBtn").addEventListener("click", () => {
+      setUserSession({ name: "Harsh Mishra", email: "customer@gmail.com (Google Demo)", picture: "" }, false);
+    });
+
+    document.getElementById("demoAdminBtn").addEventListener("click", () => {
+      setUserSession({ name: "Anchal Mishra (Admin)", email: "admin@ambikatyres.in", picture: "" }, true);
+    });
+
+    document.getElementById("logoutBtn").addEventListener("click", () => {
+      currentUser = null;
+      isAdmin = false;
+      document.getElementById("userNameDisplay").textContent = "Guest Visitor";
+      document.getElementById("userEmailDisplay").textContent = "Sign in with Google or Demo Account to sync orders";
+      document.getElementById("userAvatar").textContent = "AT";
+      document.getElementById("logoutBtn").style.display = "none";
+      document.getElementById("roleBadge").textContent = "Customer View";
+      document.getElementById("roleBadge").className = "status-pill status-preparing";
+      renderOrders();
+    });
+
+    // Modal controls
+    const modal = document.getElementById("loginModal");
+    document.getElementById("openLoginBtn").addEventListener("click", () => modal.classList.add("active"));
+    document.getElementById("closeModalBtn").addEventListener("click", () => modal.classList.remove("active"));
+    document.getElementById("modalDemoCust").addEventListener("click", () => {
+      setUserSession({ name: "Harsh Mishra", email: "customer@gmail.com (Google Demo)", picture: "" }, false);
+      modal.classList.remove("active");
+    });
+    document.getElementById("modalDemoAdmin").addEventListener("click", () => {
+      setUserSession({ name: "Anchal Mishra (Admin)", email: "admin@ambikatyres.in", picture: "" }, true);
+      modal.classList.remove("active");
+    });
+
+    renderOrders();
   </script>
 </body>
 </html>
